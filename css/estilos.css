@@ -52,7 +52,6 @@ h3 {
 	align-items: center;
 	gap: 20px;
 	text-align: center;
-	font-size: 42px;
 	color: #40352A;
 	margin-bottom: 40px;
 }
@@ -62,7 +61,6 @@ h3 {
 }
 
 .adorno {
-	width: 160px;
 	vertical-align: middle;
 }
 
@@ -111,7 +109,7 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	padding: 25px 5%;
+	padding: 25px 3%;
 	transition: 0.3s;
 }
 
@@ -146,7 +144,7 @@ header.sticky .logo h3 {
 nav {
 	background-color: #40352A;
 	color: white;
-	padding: 15px 40px;
+	padding: 15px 30px;
 	border-radius: 30px;
 	font-family: 'Open Sans', sans-serif;
 	font-size: 18px;
@@ -216,7 +214,6 @@ nav a:hover {
 
 .slider {
 	position: relative;
-	height: 550px;
 	overflow: hidden;
 }
 
@@ -244,14 +241,12 @@ nav a:hover {
 }
 
 .texto-slider h1 {
-	font-size: 55px;
 	color: #F2EFE1;
 }
 
 .texto-slider h2 {
 	font-family: 'League Spartan', sans-serif;
 	font-weight: bold;
-	font-size: 45px;
 	color: white;
 }
 
@@ -766,10 +761,199 @@ tr:hover {
 	50% { opacity: 0; }
 }
 
-@media (max-width: 750px) {
+@media screen and (min-width: 1024px) {
+	.slider {
+		height: 550px;
+	}
+
+	.texto-slider h1 {
+		font-size: 55px;
+	}
+
+	.texto-slider h2 {
+		font-size: 45px;
+	}
+
+	.titulo {
+		font-size: 42px;
+	}
+
+	.adorno {
+		width: 160px;
+	}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+	nav {
+		font-size: 14px;
+		padding: 12px 15px;
+	}
+
+	nav a {
+		margin: 0 3px;
+	}
+
+	.slider {
+		height: 450px;
+	}
+
+	.texto-slider h1 {
+		font-size: 40px;
+	}
+
+	.texto-slider h2 {
+		font-size: 32px;
+	}
+
+	.redes-slider img {
+		width: 45px;
+	}
+
+	.titulo {
+		font-size: 34px;
+	}
+
+	.adorno {
+		width: 100px;
+	}
+
+	.tarjeta img {
+		height: 200px;
+	}
+
+	#Contenedor {
+		width: 300px;
+		height: 300px;
+	}
+
+	#Contenedor:hover {
+		width: 380px;
+	}
+
+	.anuncio-texto h2 {
+		font-size: 30px;
+	}
+
+	.valores {
+		flex-wrap: wrap;
+	}
+
+	.valor {
+		width: 45%;
+		margin-bottom: 30px;
+	}
+
+	.completa {
+		height: 450px;
+	}
+
+	.alta {
+		height: 280px;
+	}
+
+	.baja {
+		height: 160px;
+	}
+}
+
+@media screen and (max-width: 767px) {
+	html {
+		scroll-padding-top: 130px;
+	}
+
 	nav {
 		position: fixed;
 		left: -100%;
 		width: 100%;
+	}
+
+	header {
+		justify-content: center;
+		padding: 15px 5%;
+	}
+
+	.tarjetas, .anuncio, .nosotros-contenido, .multimedia, .contacto-contenido, .taller, #modelado, footer {
+		flex-direction: column;
+	}
+
+	footer {
+		gap: 20px;
+	}
+
+	.slider {
+		height: 300px;
+	}
+
+	.texto-slider {
+		left: 6%;
+		right: 6%;
+	}
+
+	.texto-slider h1 {
+		font-size: 24px;
+	}
+
+	.texto-slider h2 {
+		font-size: 19px;
+	}
+
+	.redes-slider, .adorno, .preguntas-img {
+		display: none;
+	}
+
+	.titulo, .anuncio-texto h2 {
+		font-size: 24px;
+	}
+
+	.tarjeta, .anuncio-texto, .nosotros-texto, .nosotros-imagen, .multimedia video, .caja-gif, .info, .formulario, .taller img, .taller-texto, .preguntas-texto, .valor, .columna, .ancha {
+		width: 100%;
+	}
+
+	.anuncio, .preguntas-texto, footer, .copyright {
+		text-align: center;
+	}
+
+	#Contenedor {
+		width: 240px;
+		height: 240px;
+	}
+
+	#Contenedor:hover {
+		width: 270px;
+	}
+
+	#Contenedor p, .banner h1 {
+		font-size: 28px;
+	}
+
+	.valores, .galeria, .redes {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+
+	.valor {
+		margin-bottom: 20px;
+	}
+
+	.derecha {
+		justify-content: center;
+	}
+
+	.columna, .ancha {
+		flex: none;
+	}
+
+	.alta, .baja, .completa, .taller img {
+		height: 250px;
+	}
+
+	.redes h2 {
+		width: 100%;
+		margin: 0;
+	}
+
+	th, td {
+		padding: 6px;
+		font-size: 13px;
 	}
 }
