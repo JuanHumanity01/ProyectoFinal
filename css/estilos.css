@@ -6,6 +6,20 @@
 
 html {
 	scroll-behavior: smooth;
+	scroll-padding-top: 150px;
+}
+
+::-webkit-scrollbar {
+	width: 10px;
+}
+
+::-webkit-scrollbar-track {
+	background-color: #F2EFE1;
+}
+
+::-webkit-scrollbar-thumb {
+	background-color: #A67C53;
+	border-radius: 12px;
 }
 
 body {
@@ -90,10 +104,24 @@ h3 {
 }
 
 header {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	background-color: #F2EFE1;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	padding: 25px 5%;
+	transition: 0.3s;
+}
+
+header.sticky {
+	background-color: #40352A;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+header.sticky .logo h3 {
+	color: #F2EFE1;
 }
 
 .logo, .logo-footer {
@@ -135,6 +163,68 @@ nav a:hover {
 	color: #FFD1A5;
 }
 
+.desplegable {
+	position: relative;
+	display: inline-block;
+}
+
+.submenu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 100%;
+	background-color: #40352A;
+	border-radius: 0 0 15px 15px;
+	max-height: 0;
+	overflow: hidden;
+	transition: max-height 0.5s;
+}
+
+.desplegable:hover .submenu {
+	max-height: 200px;
+}
+
+.submenu a {
+	display: block;
+	margin: 0;
+	padding: 10px 15px;
+	font-size: 16px;
+}
+
+.submenu a:hover {
+	background-color: #A67C53;
+	color: white;
+}
+
+.menu-btn, .cerrar-btn {
+	display: none;
+	background-color: #40352A;
+	color: white;
+	border: none;
+	border-radius: 10px;
+	font-size: 28px;
+	padding: 5px 15px;
+	cursor: pointer;
+}
+
+.subir {
+	display: none;
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	z-index: 50;
+	background-color: #40352A;
+	color: white;
+	font-size: 22px;
+	text-decoration: none;
+	padding: 8px 15px;
+	border-radius: 8px;
+}
+
+.subir:hover {
+	background-color: #A67C53;
+}
+
 .slider {
 	position: relative;
 	height: 550px;
@@ -146,6 +236,10 @@ nav a:hover {
 	width: 600%;
 	height: 100%;
 	animation: movimiento 24s infinite;
+}
+
+.slider:hover .slides {
+	animation-play-state: paused;
 }
 
 .slides img {
@@ -685,25 +779,76 @@ tr:hover {
 	50% { opacity: 0; }
 }
 
-@media (max-width: 768px) {
-	header, .tarjetas, .anuncio, .nosotros-contenido, .multimedia, .contacto-contenido, .taller, #modelado, footer {
-		flex-direction: column;
-	}
-
-	header, footer {
-		gap: 20px;
+@media (max-width: 1100px) {
+	header {
+		padding: 25px 3%;
 	}
 
 	nav {
-		text-align: center;
+		font-size: 14px;
 		padding: 12px 20px;
-		border-radius: 20px;
-		font-size: 15px;
 	}
 
 	nav a {
-		display: inline-block;
-		margin: 5px;
+		margin: 0 5px;
+	}
+}
+
+@media (max-width: 768px) {
+	html {
+		scroll-padding-top: 120px;
+	}
+
+	.tarjetas, .anuncio, .nosotros-contenido, .multimedia, .contacto-contenido, .taller, #modelado, footer {
+		flex-direction: column;
+	}
+
+	footer {
+		gap: 20px;
+	}
+
+	header {
+		padding: 10px 5%;
+	}
+
+	.menu-btn, .cerrar-btn, .desplegable {
+		display: block;
+	}
+
+	.cerrar-btn {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+	}
+
+	nav {
+		position: fixed;
+		top: 0;
+		left: -100%;
+		width: 75%;
+		height: 100vh;
+		border-radius: 0;
+		padding: 70px 30px;
+		transition: left 0.5s;
+	}
+
+	nav.abierto {
+		left: 0;
+	}
+
+	nav a {
+		display: block;
+		margin: 15px 0;
+		font-size: 20px;
+	}
+
+	nav span {
+		display: none;
+	}
+
+	.submenu {
+		position: static;
+		max-height: none;
 	}
 
 	.slider {
@@ -789,10 +934,6 @@ tr:hover {
 }
 
 @media (max-width: 480px) {
-	nav {
-		font-size: 13px;
-	}
-
 	.slider {
 		height: 300px;
 	}

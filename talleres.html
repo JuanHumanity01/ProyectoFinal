@@ -19,12 +19,22 @@
 			<p>Hecho a mano, con calma</p>
 		</div>
 
+		<button class="menu-btn">☰</button>
+
 		<nav>
-			<a href="index.html#inicio">INICIO</a> |
-			<a href="index.html#nosotros">NOSOTROS</a> |
-			<a href="index.html#galeria">GALERÍA</a> |
-			<a href="index.html#contacto">CONTACTO</a> |
-			<a href="talleres.html">PIEZAS & TALLERES</a>
+			<button class="cerrar-btn">✕</button>
+			<a href="index.html#inicio">INICIO</a> <span>|</span>
+			<a href="index.html#nosotros">NOSOTROS</a> <span>|</span>
+			<a href="index.html#galeria">GALERÍA</a> <span>|</span>
+			<a href="index.html#contacto">CONTACTO</a> <span>|</span>
+			<div class="desplegable">
+				<a href="talleres.html">PIEZAS & TALLERES ▾</a>
+				<div class="submenu">
+					<a href="talleres.html#torno">Taller de torno</a>
+					<a href="talleres.html#modelado">Modelado a mano</a>
+					<a href="talleres.html#esmaltado">Esmaltado</a>
+				</div>
+			</div>
 		</nav>
 	</header>
 
@@ -177,5 +187,8 @@
 		</div>
 	</footer>
 
+	<a href="#" class="subir">↑</a>
+
+	<script src="js/script.js"></script>
 </body>
 </html>
