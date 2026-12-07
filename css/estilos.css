@@ -231,12 +231,10 @@ nav a:hover {
 	overflow: hidden;
 }
 
-.slides {
-	display: flex;
+.slides {display: flex;
 	width: 600%;
 	height: 100%;
-	animation: movimiento 24s infinite;
-}
+	animation: movimiento 24s infinite;}
 
 .slider:hover .slides {
 	animation-play-state: paused;
