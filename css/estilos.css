@@ -1,50 +1,31 @@
-* {
-	margin: 0;
+* {margin: 0;
 	padding: 0;
-	box-sizing: border-box;
-}
+	box-sizing: border-box;}
 
-html {
-	scroll-behavior: smooth;
-}
+html {scroll-behavior: smooth;}
 
-body {
-	font-family: 'Didact Gothic', sans-serif;
+body {font-family: 'Didact Gothic', sans-serif;
 	background-color: #F2EFE1;
-	color: #333;
-}
+	color: #333;}
 
-h1, h2 {
-	font-family: 'Rammetto One', cursive;
-	font-weight: normal;
-}
+h1, h2 {font-family: 'Rammetto One', cursive;
+	font-weight: normal;}
 
-h3 {
-	font-family: 'League Spartan', sans-serif;
-}
+h3 {font-family: 'League Spartan', sans-serif;}
 
-hr {
-	width: 100px;
+hr {width: 100px;
 	border: 2px solid #A67C53;
-	margin: 10px auto 30px auto;
-}
+	margin: 10px auto 30px auto;}
 
-.seccion {
-	padding: 50px 10%;
-}
+.seccion {padding: 50px 10%;}
 
-.titulo {
-	text-align: center;
+.titulo {text-align: center;
 	font-size: 35px;
-	color: #40352A;
-}
+	color: #40352A;}
 
-.blanco {
-	color: white;
-}
+.blanco {color: white;}
 
-.boton {
-	display: inline-block;
+.boton {display: inline-block;
 	padding: 10px 25px;
 	background: linear-gradient(to right, #A67C53, #40352A);
 	color: white;
@@ -52,79 +33,54 @@ hr {
 	border: none;
 	border-radius: 5px;
 	font-size: 16px;
-	cursor: pointer;
-}
+	cursor: pointer;}
 
-.boton:hover {
-	background: linear-gradient(to right, #40352A, #A67C53);
-	color: #FFD1A5;
-}
+.boton:hover {background: linear-gradient(to right, #40352A, #A67C53);
+	color: #FFD1A5;}
 
-.subtitulo {
-	text-align: center;
+.subtitulo {text-align: center;
 	color: #40352A;
 	font-size: 28px;
-	margin: 50px 0 30px 0;
-}
+	margin: 50px 0 30px 0;}
 
-.precio {
-	color: #A67C53;
+.precio {color: #A67C53;
 	font-size: 20px;
-	font-weight: bold;
-}
+	font-weight: bold;}
 
-header {
-	background: linear-gradient(to right, #40352A, #A67C53);
+header {background-color: #40352A;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	padding: 10px 5%;
-}
+	padding: 10px 5%;}
 
-.logo {
-	display: flex;
-	align-items: center;
-}
+.logo {display: flex;
+	align-items: center;}
 
-.logo img {
-	width: 40px;
-	margin-right: 10px;
-}
+.logo img {width: 40px;
+	margin-right: 10px;}
 
-.logo h3 {
-	color: white;
-	font-size: 20px;
-}
+.logo h3 {color: white;
+	font-size: 20px;}
 
-.logo p {
-	color: #FFD1A5;
-	font-size: 13px;
-}
+.logo p {color: #FFD1A5;
+	font-size: 13px;}
 
-nav a {
-	color: white;
+nav a {color: white;
 	text-decoration: none;
 	margin-left: 20px;
-	font-size: 17px;
-}
+	font-size: 17px;}
 
-nav a:hover {
-	color: #FFD1A5;
-	text-decoration: underline;
-}
+nav a:hover {color: #FFD1A5;
+	text-decoration: underline;}
 
-.boton-menu {
-	background-color: #FFD1A5;
+.boton-menu {background-color: #FFD1A5;
 	color: #40352A !important;
 	padding: 8px 12px;
-	border-radius: 5px;
-}
+	border-radius: 5px;}
 
-.slider {
-	height: 500px;
+.slider {height: 500px;
 	overflow: hidden;
-	position: relative;
-}
+	position: relative;}
 
 .slides {
 	display: flex;
